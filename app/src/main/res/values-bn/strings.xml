@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">নেট পাহারা</string>
+    <string name="device_admin_label">নেট পাহারা আনইনস্টল সুরক্ষা</string>
+    <string name="device_admin_description">নেট পাহারা ডিলিট করা কঠিন করে। অন্য কোনো অ্যাডমিন ক্ষমতা ব্যবহার করে না।</string>
+    <string name="device_admin_disable_warning">এটি বন্ধ করলে নেট পাহারা ডিলিট করা যাবে।</string>
+    <string name="vpn_notification_channel_name">সুরক্ষার অবস্থা</string>
+    <string name="vpn_notification_channel_description">অ্যাপের ইন্টারনেট ব্লক চালু থাকলে দেখায়।</string>
+    <string name="vpn_alert_channel_name">সুরক্ষা সতর্কতা</string>
+    <string name="vpn_alert_channel_description">VPN সুরক্ষা বন্ধ হয়ে গেলে সতর্ক করে।</string>
+
+    <!-- Language -->
+    <string name="lang_toggle_pill">English</string>
+    <string name="lang_english">English</string>
+    <string name="lang_bangla">বাংলা</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_apps">অ্যাপ</string>
+    <string name="nav_schedules">সময়সূচি</string>
+    <string name="nav_settings">সেটিংস</string>
+
+    <!-- Common Buttons -->
+    <string name="btn_cancel">বাতিল</string>
+    <string name="btn_delete">মুছুন</string>
+    <string name="btn_save">সেভ করুন</string>
+    <string name="btn_ok">ঠিক আছে</string>
+    <string name="btn_allow">অনুমতি দিন</string>
+    <string name="btn_change">বদলান</string>
+    <string name="btn_lock">লক করুন</string>
+    <string name="badge_done">চালু আছে</string>
+    <string name="cd_close">বন্ধ করুন</string>
+    <string name="cd_clear">মুছুন</string>
+
+    <!-- Dashboard -->
+    <string name="status_on_title">সুরক্ষা চালু আছে</string>
+    <plurals name="status_on_desc">
+        <item quantity="one">এখন %1$d টি অ্যাপের নেট বন্ধ</item>
+        <item quantity="other">এখন %1$d টি অ্যাপের নেট বন্ধ</item>
+    </plurals>
+    <string name="status_idle_title">ব্লক করার জন্য প্রস্তুত</string>
+    <string name="status_idle_desc">কোনো অ্যাপের পাশের সুইচ চালু করলেই তার নেট বন্ধ হবে।</string>
+    <string name="status_paused_title">সুরক্ষা সাময়িক বন্ধ</string>
+    <string name="status_paused_desc">আবার চালু না করা পর্যন্ত সব অ্যাপে নেট চলবে।</string>
+    <string name="status_vpn_title">VPN অনুমতি দরকার</string>
+    <string name="status_vpn_desc">নেট পাহারা ফোনের ভেতরের VPN দিয়ে নেট বন্ধ করে।</string>
+    <string name="stat_blocked_now">এখন বন্ধ</string>
+    <string name="stat_always_blocked">সবসময়</string>
+    <string name="stat_time_blocked">সময়সূচিতে</string>
+
+    <string name="search_hint">অ্যাপ খুঁজুন</string>
+    <string name="filter_all">সব (%1$d)</string>
+    <string name="filter_blocked">নেট বন্ধ (%1$d)</string>
+    <string name="filter_allowed">নেট চালু (%1$d)</string>
+    <string name="show_system_apps">সিস্টেম অ্যাপ</string>
+    <string name="no_apps">কোনো অ্যাপ পাওয়া যায়নি</string>
+    <string name="no_apps_hint">অন্য নাম বা অন্য ফিল্টার দিয়ে দেখুন।</string>
+
+    <string name="app_tag_system">সিস্টেম</string>
+    <string name="app_net_allowed">নেট চালু</string>
+    <string name="app_net_blocked_247">নেট বন্ধ</string>
+    <string name="app_net_blocked_paused">ব্লক করা, তবে এখন পজ</string>
+    <string name="app_net_blocked_schedule">%1$s: নেট বন্ধ</string>
+    <string name="app_net_scheduled_later">সময়সূচি: %1$s</string>
+
+    <!-- Guided Setup Checklist -->
+    <string name="setup_title">সেটআপ শেষ করুন</string>
+    <string name="setup_vpn_title">VPN অনুমতি</string>
+    <string name="setup_vpn_desc">নেট বন্ধ করতে লাগবে</string>
+    <string name="setup_notif_title">নোটিফিকেশন</string>
+    <string name="setup_notif_desc">কয়টি অ্যাপ বন্ধ আছে তা দেখায়</string>
+    <string name="setup_alarm_title">সঠিক সময়</string>
+    <string name="setup_alarm_desc">সময়সূচি ঠিক মিনিটে শুরু ও শেষ হয়</string>
+    <string name="setup_battery_title">ব্যাকগ্রাউন্ডে চালু</string>
+    <string name="setup_battery_desc">ব্যাটারি সেভার যেন অ্যাপ বন্ধ না করে</string>
+    <string name="setup_admin_title">আনইনস্টল সুরক্ষা</string>
+    <string name="setup_admin_desc">অ্যাপ ডিলিট করা কঠিন করে</string>
+
+    <!-- Schedules Screen -->
+    <string name="sched_title">সময়সূচি</string>
+    <string name="sched_subtitle">নির্দিষ্ট সময়ে নিজে থেকেই অ্যাপ বন্ধ হবে</string>
+    <string name="sched_next">পরের পরিবর্তন: %1$s</string>
+    <string name="sched_add">নতুন সময়সূচি</string>
+    <string name="sched_empty_title">এখনো কোনো সময়সূচি নেই</string>
+    <string name="sched_empty_desc">পড়া বা ঘুমের সময় গেম ও সোশ্যাল মিডিয়া নিজে থেকেই বন্ধ রাখুন।</string>
+    <string name="sched_create_first">সময়সূচি তৈরি করুন</string>
+    <string name="sched_active_now">এখন চলছে</string>
+    <string name="sched_overnight">রাতভর</string>
+    <plurals name="sched_apps_count">
+        <item quantity="one">%1$d টি অ্যাপ</item>
+        <item quantity="other">%1$d টি অ্যাপ</item>
+    </plurals>
+    <string name="sched_delete">মুছুন</string>
+    <string name="sched_delete_title">\"%1$s\" মুছে ফেলবেন?</string>
+    <string name="sched_delete_msg">এই সময়সূচিটি (%1$s) মুছে যাবে।</string>
+
+    <!-- Days -->
+    <string name="day_letter_sun">র</string>
+    <string name="day_letter_mon">সো</string>
+    <string name="day_letter_tue">ম</string>
+    <string name="day_letter_wed">বু</string>
+    <string name="day_letter_thu">বৃ</string>
+    <string name="day_letter_fri">শু</string>
+    <string name="day_letter_sat">শ</string>
+    <string name="day_short_sun">রবি</string>
+    <string name="day_short_mon">সোম</string>
+    <string name="day_short_tue">মঙ্গল</string>
+    <string name="day_short_wed">বুধ</string>
+    <string name="day_short_thu">বৃহঃ</string>
+    <string name="day_short_fri">শুক্র</string>
+    <string name="day_short_sat">শনি</string>
+    <string name="days_everyday">প্রতিদিন</string>
+    <string name="days_weekdays">সোম – শুক্র</string>
+    <string name="days_weekends">শনি ও রবি</string>
+    <string name="days_sun_thu">রবি – বৃহঃ</string>
+    <string name="days_none">কোনো দিন বাছা হয়নি</string>
+
+    <!-- Presets & Schedule Editor -->
+    <string name="preset_study">পড়ার সময়</string>
+    <string name="preset_bed">ঘুমের সময়</string>
+    <string name="preset_school">স্কুলের সময়</string>
+    <string name="edit_new">নতুন সময়সূচি</string>
+    <string name="edit_edit">সময়সূচি পরিবর্তন</string>
+    <string name="edit_name_label">সময়সূচির নাম</string>
+    <string name="edit_name_hint">যেমন: পড়ার সময়</string>
+    <string name="edit_time_title">সময়</string>
+    <string name="edit_starts">শুরু</string>
+    <string name="edit_ends">শেষ</string>
+    <string name="edit_overnight_note">পরদিন সকাল %1$s-এ শেষ হবে।</string>
+    <string name="edit_days_title">দিন</string>
+    <string name="edit_apps_title">যেসব অ্যাপ বন্ধ হবে</string>
+    <string name="edit_select_visible">সব বাছুন</string>
+    <string name="edit_clear_all">সব বাদ দিন</string>
+    <string name="picker_start">শুরুর সময় বাছুন</string>
+    <string name="picker_end">শেষের সময় বাছুন</string>
+    <string name="err_name">সময়সূচির একটি নাম দিন।</string>
+    <string name="err_days">অন্তত একটি দিন বাছুন।</string>
+    <string name="err_apps">অন্তত একটি অ্যাপ বাছুন।</string>
+
+    <!-- Settings Screen -->
+    <string name="set_title">সেটিংস</string>
+    <string name="set_sec_pin">পিন ও লক</string>
+    <string name="set_change_pin">পিন বদলান</string>
+    <string name="set_change_pin_desc">এখন %1$d সংখ্যার পিন চালু আছে</string>
+    <string name="set_bio">ফিঙ্গারপ্রিন্ট বা ফেস আনলক</string>
+    <string name="set_bio_ok">পিন না লিখেই অ্যাপ খুলুন</string>
+    <string name="set_bio_no">আগে ফোনের সেটিংসে ফিঙ্গারপ্রিন্ট বা ফেস যোগ করুন</string>
+    <string name="set_lock">এখনই লক করুন</string>
+    <string name="set_lock_desc">অ্যাপ থেকে বের হলেও লক হয়ে যায়</string>
+    <string name="set_sec_safety">কেউ যেন বন্ধ করতে না পারে</string>
+    <string name="set_admin_title">আনইনস্টল সুরক্ষা</string>
+    <string name="set_admin_on">চালু আছে। ডিলিট করার আগে এই অ্যাপ বা ফোনের সেটিংস থেকে এটি বন্ধ করতে হবে।</string>
+    <string name="set_admin_off">অ্যাপ ডিলিট করা কঠিন করে</string>
+    <string name="set_vpn_title">Always-on VPN</string>
+    <string name="set_vpn_steps">VPN বন্ধ হয়ে গেলেও নিজে থেকে আবার চালু হয়।\n\n১. VPN সেটিংস খুলুন।\n২. নেট পাহারার পাশের গিয়ার আইকনে চাপুন।\n৩. \"Always-on VPN\" চালু করুন।\n\n\"Block connections without VPN\" বন্ধ রাখুন। ওটা চালু করলে সব অ্যাপের নেট বন্ধ হয়ে যাবে।</string>
+    <string name="btn_open_vpn">VPN সেটিংস খুলুন</string>
+    <string name="set_sec_bg">অনুমতি</string>
+    <string name="pin_updated">পিন বদলানো হয়েছে।</string>
+
+    <!-- PIN Setup & Lock Screen -->
+    <string name="lock_create_title">অভিভাবক পিন তৈরি করুন</string>
+    <string name="lock_confirm_title">পিনটি আবার দিন</string>
+    <string name="lock_enter_title">অভিভাবক পিন দিন</string>
+    <string name="lock_create_desc">এই পিন ছাড়া কেউ নিয়ম বদলাতে পারবে না।</string>
+    <string name="lock_confirm_desc">একই %1$d সংখ্যা আবার দিন।</string>
+    <string name="lock_enter_desc">%1$d সংখ্যার পিন</string>
+    <string name="pin_len_option">%1$d সংখ্যা</string>
+    <string name="lock_err_len">পিন ৪ থেকে ৬ সংখ্যার হতে হবে।</string>
+    <string name="lock_err_mismatch">পিন মেলেনি। আবার শুরু করুন।</string>
+    <string name="lock_err_save">পিন সেভ করা যায়নি। আবার চেষ্টা করুন।</string>
+    <string name="lock_err_wrong">ভুল পিন। আবার চেষ্টা করুন।</string>
+    <string name="lock_start_over">নতুন করে দিন</string>
+    <string name="cd_biometric">ফিঙ্গারপ্রিন্ট বা ফেস দিয়ে খুলুন</string>
+    <string name="cd_backspace">পেছনের সংখ্যা মুছুন</string>
+
+    <!-- Change PIN & Verification Dialogs -->
+    <string name="cp_verify">বর্তমান পিন দিন</string>
+    <string name="cp_new">নতুন পিন বেছে নিন</string>
+    <string name="cp_confirm">নতুন পিন নিশ্চিত করুন</string>
+    <string name="cp_verify_desc">প্রথমে আপনার বর্তমান পিনটি দিন।</string>
+    <string name="cp_new_desc">পিনের দৈর্ঘ্য বেছে নতুন পিন টাইপ করুন।</string>
+    <string name="cp_confirm_desc">নতুন %1$d সংখ্যার পিনটি আবার দিন।</string>
+    <string name="cp_err_current">বর্তমান পিন ভুল হয়েছে</string>
+    <string name="cp_err_mismatch">নতুন পিন মেলেনি। আবার দিন।</string>
+    <string name="cp_err_invalid">পিন সঠিক নয়</string>
+
+    <string name="pa_pause_title">বন্ধ করতে পিন দিন</string>
+    <string name="pa_pause_desc">সব অ্যাপের ব্লক থেমে যাবে।</string>
+    <string name="pa_admin_title">আনইনস্টল সুরক্ষা বন্ধ করবেন?</string>
+    <string name="pa_admin_desc">অভিভাবক পিন দিন।</string>
+    <string name="bio_title">অভিভাবক যাচাইকরণ</string>
+    <string name="bio_subtitle">নেট পাহারা আনলক করুন</string>
+    <string name="bio_negative">পিন ব্যবহার করুন</string>
+    <string name="bio_not_enrolled">এই ফোনে ফিঙ্গারপ্রিন্ট বা ফেস সেট করা নেই।</string>
+    <string name="bio_failed_fallback">ফিঙ্গারপ্রিন্ট খোলা যায়নি। পিন দিন।</string>
+
+    <!-- Foreground Service Notifications -->
+    <plurals name="notif_title">
+        <item quantity="one">%1$d টি অ্যাপের নেট বন্ধ</item>
+        <item quantity="other">%1$d টি অ্যাপের নেট বন্ধ</item>
+    </plurals>
+    <string name="notif_syncing">সুরক্ষা চালু হচ্ছে…</string>
+    <string name="notif_sub_fixed">বাছাই করা অ্যাপে নেট চলছে না</string>
+    <string name="notif_sub_schedule">সময়সূচি: %1$s</string>
+    <string name="notif_revoked_title">সুরক্ষা বন্ধ হয়ে গেছে</string>
+    <string name="notif_revoked_text">VPN বন্ধ করা হয়েছে। আবার ব্লক করতে নেট পাহারা খুলুন।</string>
+
+    <!-- Added in 2.0 -->
+    <string name="status_paused_until">%1$s পর্যন্ত সব অ্যাপে নেট চলবে।</string>
+    <string name="status_starting_title">সুরক্ষা চালু হচ্ছে…</string>
+    <string name="status_starting_desc">একটু সময় লাগবে। শেষ না হলে নিচে টেনে রিফ্রেশ করুন।</string>
+    <string name="btn_allow_vpn">VPN অনুমতি দিন</string>
+    <string name="btn_resume">এখনই চালু করুন</string>
+    <string name="cd_master_switch">সুরক্ষা</string>
+    <string name="cd_back">ফিরে যান</string>
+    <string name="no_blocked_title">কোনো অ্যাপ বন্ধ নেই</string>
+    <string name="no_blocked_hint">যেসব অ্যাপ বন্ধ করবেন, সেগুলো এখানে দেখাবে।</string>
+    <string name="setup_progress">%2$d টির মধ্যে %1$d টি হয়েছে</string>
+    <string name="sched_all_day">সারাদিন</string>
+    <string name="sched_paused_note">সুরক্ষা সাময়িক বন্ধ, তাই সময়সূচি এখন কাজ করছে না।</string>
+    <string name="edit_all_day_note">শুরু ও শেষ একই সময়, তাই সারাদিন চলবে।</string>
+    <string name="edit_apps_none">এখনো কোনো অ্যাপ বাছা হয়নি</string>
+    <string name="edit_choose_apps">অ্যাপ বাছুন</string>
+    <string name="picker_apps_title">অ্যাপ বাছুন</string>
+    <string name="picker_apps_count">%1$d টি বাছা হয়েছে</string>
+    <string name="btn_done">হয়ে গেছে</string>
+    <string name="set_sec_general">সাধারণ</string>
+    <string name="set_language">ভাষা</string>
+    <string name="set_theme">থিম</string>
+    <string name="theme_system">ফোনের মতো</string>
+    <string name="theme_light">হালকা</string>
+    <string name="theme_dark">গাঢ়</string>
+    <string name="set_sec_blocking">ব্লক</string>
+    <string name="set_auto_block">নতুন অ্যাপ বন্ধ রাখুন</string>
+    <string name="set_auto_block_desc">এখন থেকে ইনস্টল করা অ্যাপে আপনি অনুমতি না দেওয়া পর্যন্ত নেট চলবে না</string>
+    <string name="set_version">ভার্সন %1$s</string>
+    <string name="set_privacy">কোনো তথ্য ফোনের বাইরে যায় না। বন্ধ অ্যাপের ট্রাফিক কোনো সার্ভারে না পাঠিয়ে ফোনেই ফেলে দেওয়া হয়।</string>
+    <string name="lock_wait">অনেকবার ভুল হয়েছে। %1$s অপেক্ষা করুন।</string>
+    <string name="cd_pin_progress">%2$d সংখ্যার মধ্যে %1$d টি দেওয়া হয়েছে</string>
+    <string name="pause_title">সাময়িক বন্ধ করুন</string>
+    <string name="pause_desc">এই সময়ে সব অ্যাপে নেট চলবে। সময় শেষে নিজে থেকেই আবার ব্লক হবে।</string>
+    <string name="pause_15">১৫ মিনিট</string>
+    <string name="pause_30">৩০ মিনিট</string>
+    <string name="pause_60">১ ঘণ্টা</string>
+    <string name="pause_manual">নিজে চালু না করা পর্যন্ত</string>
+</resources>

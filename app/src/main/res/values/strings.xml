@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Net Pahara</string>
+    <string name="device_admin_label">Net Pahara uninstall protection</string>
+    <string name="device_admin_description">Makes Net Pahara harder to delete. It uses no other device admin access.</string>
+    <string name="device_admin_disable_warning">Net Pahara can be deleted once this is off.</string>
+    <string name="vpn_notification_channel_name">Protection Status</string>
+    <string name="vpn_notification_channel_description">Shows when app internet blocking is active.</string>
+    <string name="vpn_alert_channel_name">Protection Alerts</string>
+    <string name="vpn_alert_channel_description">Alerts you if VPN protection is turned off.</string>
+
+    <!-- Language -->
+    <string name="lang_toggle_pill">বাংলা</string>
+    <string name="lang_english">English</string>
+    <string name="lang_bangla">বাংলা</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_apps">Apps</string>
+    <string name="nav_schedules">Time rules</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common Buttons -->
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_allow">Allow</string>
+    <string name="btn_change">Change</string>
+    <string name="btn_lock">Lock</string>
+    <string name="badge_done">Done</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_clear">Clear</string>
+
+    <!-- Dashboard -->
+    <string name="status_on_title">Protection is on</string>
+    <plurals name="status_on_desc">
+        <item quantity="one">Internet is blocked for %1$d app</item>
+        <item quantity="other">Internet is blocked for %1$d apps</item>
+    </plurals>
+    <string name="status_idle_title">Ready to block</string>
+    <string name="status_idle_desc">Turn on the switch next to an app to cut its internet.</string>
+    <string name="status_paused_title">Protection is paused</string>
+    <string name="status_paused_desc">Every app can use the internet until you resume.</string>
+    <string name="status_vpn_title">VPN permission needed</string>
+    <string name="status_vpn_desc">Net Pahara blocks internet with a VPN that stays on this phone.</string>
+    <string name="stat_blocked_now">Blocked now</string>
+    <string name="stat_always_blocked">Always</string>
+    <string name="stat_time_blocked">By time rule</string>
+
+    <string name="search_hint">Search apps</string>
+    <string name="filter_all">All (%1$d)</string>
+    <string name="filter_blocked">Blocked (%1$d)</string>
+    <string name="filter_allowed">Allowed (%1$d)</string>
+    <string name="show_system_apps">System apps</string>
+    <string name="no_apps">No apps found</string>
+    <string name="no_apps_hint">Try another name or a different filter.</string>
+
+    <string name="app_tag_system">System</string>
+    <string name="app_net_allowed">Internet on</string>
+    <string name="app_net_blocked_247">Internet blocked</string>
+    <string name="app_net_blocked_paused">Blocked, but paused now</string>
+    <string name="app_net_blocked_schedule">Blocked by %1$s</string>
+    <string name="app_net_scheduled_later">Time rule: %1$s</string>
+
+    <!-- Guided Setup Checklist -->
+    <string name="setup_title">Finish setup</string>
+    <string name="setup_vpn_title">VPN permission</string>
+    <string name="setup_vpn_desc">Needed to block internet</string>
+    <string name="setup_notif_title">Notification</string>
+    <string name="setup_notif_desc">Shows how many apps are blocked</string>
+    <string name="setup_alarm_title">Exact timing</string>
+    <string name="setup_alarm_desc">Starts and ends time rules on the minute</string>
+    <string name="setup_battery_title">Run in background</string>
+    <string name="setup_battery_desc">Stops battery saver from closing the app</string>
+    <string name="setup_admin_title">Uninstall protection</string>
+    <string name="setup_admin_desc">Makes the app harder to delete</string>
+
+    <!-- Schedules Screen -->
+    <string name="sched_title">Time rules</string>
+    <string name="sched_subtitle">Block apps automatically at set times</string>
+    <string name="sched_next">Next change: %1$s</string>
+    <string name="sched_add">New rule</string>
+    <string name="sched_empty_title">No time rules yet</string>
+    <string name="sched_empty_desc">Block games or social media automatically during study or sleep time.</string>
+    <string name="sched_create_first">Create a rule</string>
+    <string name="sched_active_now">Active now</string>
+    <string name="sched_overnight">overnight</string>
+    <plurals name="sched_apps_count">
+        <item quantity="one">%1$d app</item>
+        <item quantity="other">%1$d apps</item>
+    </plurals>
+    <string name="sched_delete">Delete</string>
+    <string name="sched_delete_title">Delete \"%1$s\"?</string>
+    <string name="sched_delete_msg">This time rule (%1$s) will be removed.</string>
+
+    <!-- Days -->
+    <string name="day_letter_sun">S</string>
+    <string name="day_letter_mon">M</string>
+    <string name="day_letter_tue">T</string>
+    <string name="day_letter_wed">W</string>
+    <string name="day_letter_thu">T</string>
+    <string name="day_letter_fri">F</string>
+    <string name="day_letter_sat">S</string>
+    <string name="day_short_sun">Sun</string>
+    <string name="day_short_mon">Mon</string>
+    <string name="day_short_tue">Tue</string>
+    <string name="day_short_wed">Wed</string>
+    <string name="day_short_thu">Thu</string>
+    <string name="day_short_fri">Fri</string>
+    <string name="day_short_sat">Sat</string>
+    <string name="days_everyday">Every day</string>
+    <string name="days_weekdays">Mon – Fri</string>
+    <string name="days_weekends">Sat &amp; Sun</string>
+    <string name="days_sun_thu">Sun – Thu</string>
+    <string name="days_none">No day selected</string>
+
+    <!-- Presets & Schedule Editor -->
+    <string name="preset_study">Study time</string>
+    <string name="preset_bed">Sleep time</string>
+    <string name="preset_school">School time</string>
+    <string name="edit_new">New time rule</string>
+    <string name="edit_edit">Edit time rule</string>
+    <string name="edit_name_label">Rule name</string>
+    <string name="edit_name_hint">e.g. Study time</string>
+    <string name="edit_time_title">Time</string>
+    <string name="edit_starts">Starts</string>
+    <string name="edit_ends">Ends</string>
+    <string name="edit_overnight_note">Ends the next morning at %1$s.</string>
+    <string name="edit_days_title">Days</string>
+    <string name="edit_apps_title">Apps to block</string>
+    <string name="edit_select_visible">Select all</string>
+    <string name="edit_clear_all">Clear</string>
+    <string name="picker_start">Select Start Time</string>
+    <string name="picker_end">Select End Time</string>
+    <string name="err_name">Enter a rule name.</string>
+    <string name="err_days">Choose at least one day.</string>
+    <string name="err_apps">Choose at least one app.</string>
+
+    <!-- Settings Screen -->
+    <string name="set_title">Settings</string>
+    <string name="set_sec_pin">PIN and lock</string>
+    <string name="set_change_pin">Change PIN</string>
+    <string name="set_change_pin_desc">%1$d-digit PIN in use</string>
+    <string name="set_bio">Fingerprint or face unlock</string>
+    <string name="set_bio_ok">Open the app without typing the PIN</string>
+    <string name="set_bio_no">Add a fingerprint or face in phone settings first</string>
+    <string name="set_lock">Lock now</string>
+    <string name="set_lock_desc">The app also locks when you leave it</string>
+    <string name="set_sec_safety">Protection from tampering</string>
+    <string name="set_admin_title">Uninstall protection</string>
+    <string name="set_admin_on">On. It must be turned off in this app or phone settings before deleting.</string>
+    <string name="set_admin_off">Makes the app harder to delete</string>
+    <string name="set_vpn_title">Always-on VPN</string>
+    <string name="set_vpn_steps">Restarts blocking by itself if the VPN is turned off.\n\n1. Open VPN settings.\n2. Tap the gear next to Net Pahara.\n3. Turn on \"Always-on VPN\".\n\nKeep \"Block connections without VPN\" off. It would cut the internet for every app.</string>
+    <string name="btn_open_vpn">Open VPN settings</string>
+    <string name="set_sec_bg">Permissions</string>
+    <string name="pin_updated">PIN changed.</string>
+
+    <!-- PIN Setup & Lock Screen -->
+    <string name="lock_create_title">Set a parent PIN</string>
+    <string name="lock_confirm_title">Confirm the PIN</string>
+    <string name="lock_enter_title">Enter parent PIN</string>
+    <string name="lock_create_desc">Only someone with this PIN can change the rules.</string>
+    <string name="lock_confirm_desc">Enter the same %1$d digits again.</string>
+    <string name="lock_enter_desc">%1$d digits</string>
+    <string name="pin_len_option">%1$d digits</string>
+    <string name="lock_err_len">The PIN must be 4 to 6 digits.</string>
+    <string name="lock_err_mismatch">The PINs did not match. Start again.</string>
+    <string name="lock_err_save">Could not save the PIN. Try again.</string>
+    <string name="lock_err_wrong">Wrong PIN. Try again.</string>
+    <string name="lock_start_over">Start over</string>
+    <string name="cd_biometric">Unlock with fingerprint or face</string>
+    <string name="cd_backspace">Backspace</string>
+
+    <!-- Change PIN & Verification Dialogs -->
+    <string name="cp_verify">Current PIN</string>
+    <string name="cp_new">New PIN</string>
+    <string name="cp_confirm">Confirm new PIN</string>
+    <string name="cp_verify_desc">Enter the PIN you use now.</string>
+    <string name="cp_new_desc">Choose a length and enter the new PIN.</string>
+    <string name="cp_confirm_desc">Re-enter your new %1$d-digit PIN.</string>
+    <string name="cp_err_current">Wrong PIN</string>
+    <string name="cp_err_mismatch">The new PINs did not match. Try again.</string>
+    <string name="cp_err_invalid">Invalid PIN</string>
+
+    <string name="pa_pause_title">Enter PIN to pause</string>
+    <string name="pa_pause_desc">Blocking stops for all apps.</string>
+    <string name="pa_admin_title">Turn off uninstall protection?</string>
+    <string name="pa_admin_desc">Enter the parent PIN.</string>
+    <string name="bio_title">Parent check</string>
+    <string name="bio_subtitle">Unlock Net Pahara</string>
+    <string name="bio_negative">Use PIN</string>
+    <string name="bio_not_enrolled">No fingerprint or face enrolled on this phone.</string>
+    <string name="bio_failed_fallback">Could not open biometric prompt. Please enter PIN.</string>
+
+    <!-- Foreground Service Notifications -->
+    <plurals name="notif_title">
+        <item quantity="one">%1$d app blocked</item>
+        <item quantity="other">%1$d apps blocked</item>
+    </plurals>
+    <string name="notif_syncing">Starting protection…</string>
+    <string name="notif_sub_fixed">Internet is off for the apps you chose</string>
+    <string name="notif_sub_schedule">Time rule: %1$s</string>
+    <string name="notif_revoked_title">Protection stopped</string>
+    <string name="notif_revoked_text">The VPN was turned off. Open Net Pahara to block again.</string>
+
+    <!-- Added in 2.0 -->
+    <string name="status_paused_until">Every app can use the internet until %1$s.</string>
+    <string name="status_starting_title">Starting protection…</string>
+    <string name="status_starting_desc">This takes a moment. If it does not finish, pull down to refresh.</string>
+    <string name="btn_allow_vpn">Allow VPN</string>
+    <string name="btn_resume">Resume now</string>
+    <string name="cd_master_switch">Protection</string>
+    <string name="cd_back">Back</string>
+    <string name="no_blocked_title">No blocked apps</string>
+    <string name="no_blocked_hint">Apps you block will show here.</string>
+    <string name="setup_progress">%1$d of %2$d done</string>
+    <string name="sched_all_day">All day</string>
+    <string name="sched_paused_note">Protection is paused, so time rules are not blocking now.</string>
+    <string name="edit_all_day_note">Start and end are the same, so this rule runs all day.</string>
+    <string name="edit_apps_none">No apps chosen yet</string>
+    <string name="edit_choose_apps">Choose apps</string>
+    <string name="picker_apps_title">Choose apps</string>
+    <string name="picker_apps_count">%1$d chosen</string>
+    <string name="btn_done">Done</string>
+    <string name="set_sec_general">General</string>
+    <string name="set_language">Language</string>
+    <string name="set_theme">Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="set_sec_blocking">Blocking</string>
+    <string name="set_auto_block">Block new apps</string>
+    <string name="set_auto_block_desc">Apps installed from now on start without internet until you allow them</string>
+    <string name="set_version">Version %1$s</string>
+    <string name="set_privacy">Nothing leaves this phone. Blocked traffic is dropped here, not sent to a server.</string>
+    <string name="lock_wait">Too many wrong tries. Wait %1$s.</string>
+    <string name="cd_pin_progress">%1$d of %2$d digits entered</string>
+    <string name="pause_title">Pause protection</string>
+    <string name="pause_desc">All apps get internet while paused. After the time you choose, blocking starts again by itself.</string>
+    <string name="pause_15">15 minutes</string>
+    <string name="pause_30">30 minutes</string>
+    <string name="pause_60">1 hour</string>
+    <string name="pause_manual">Until I turn it on</string>
+</resources>
